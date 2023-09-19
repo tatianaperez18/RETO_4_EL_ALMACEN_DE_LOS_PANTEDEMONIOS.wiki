@@ -1,6 +1,6 @@
 # RETO_Nº_4_EL_ALMACEN_DE_LOS_PANDEMONIOS
 
-###Resolver los siguientes problemas usando notebook de python 
+##### Resolver los siguientes problemas usando notebook de python 
 1. Dado un número entero, determinar si ese número corresponde al código ASCII de una vocal minúscula.
 
 * en este punto, cree las entradas para insertar el numero con la funcion int que declara que sea entero y input para que el usuario ejecute el dato y la lista del numero correspondiente de las vocales minusculas del codigo ASCII.
