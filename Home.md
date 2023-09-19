@@ -3,8 +3,8 @@
 ##### Resolver los siguientes problemas usando notebook de python 
 1. Dado un número entero, determinar si ese número corresponde al código ASCII de una vocal minúscula.
 
-* en este punto, cree las entradas para insertar el numero con la funcion int que declara que sea entero y input para que el usuario ejecute el dato y la lista del numero correspondiente de las vocales minusculas del codigo ASCII.
-* luego, en el proceso si este numero pertenece a la lista del numero de las vocales miusculas, entonces, enviara el mensaje correspondiente, si no es asi, tambien imprimira el mensaje correspondiente.
+* en este punto, cree las entradas para insertar el numero con la función int( ), que declara que sea entero y input( ), para que el usuario ejecute el dato, y cree la lista del numero correspondiente de las vocales minúsculas del código ASCII.
+* luego, en el proceso si este numero pertenece a la lista del numero de las vocales minúsculas, entonces, enviara el mensaje correspondiente, si no es así, también imprimirá el mensaje correspondiente.
 
 ```pseudocode
 print("Determinar si el número n corresponde al código ASCII de una vocal minúscula")
@@ -20,10 +20,11 @@ else:
 [![punto1.png](https://i.postimg.cc/C1j9X4vT/punto1.png)](https://postimg.cc/62pHGCJY)
 
 2.  Dada una cadena de longitud 1, determine si el código ASCII de primera letra de la cadena es par o no.
-* Para este declare la entrada cadena para ingresar el caracter de longitud 1
-* luego en proceso declare un condicional if verificando si la cadena contiene longitud 1 utilizando (len)  entonces si la cadena contiene 1 caracter el codigo dentro del bloque if se ejecutara de lo contrario se imprimira que este debe contener una longitud de 1 
-* Luego, ejecute una entrada para obtener el valor ASCII utilizando la funcion ord para hallar el valor ASCII de la cadena  y que se imprima el valor de ASCII.
-* consiguiente a esto declare otro condicional, para hallar si es par o impar dividiendolo en dos y verificando que su residuo sea de cero.
+
+* Para este declare la entrada cadena para ingresar el carácter de longitud 1.
+* luego, en proceso declare un condicional if, verificando si la cadena contiene longitud 1 utilizando la función len( ),  entonces, si la cadena contiene 1 carácter el código dentro del bloque if se ejecutara de lo contrario se imprimirá que este debe contener una longitud de 1 
+* Luego, ejecute una entrada para obtener el valor ASCII utilizando la función ord( ), para hallar el valor ASCII de la cadena  y que se imprima el valor de ASCII.
+* consiguiente a esto, declare otro condicional, para hallar si es par o impar dividiéndolo en dos y verificando que su residuo sea de cero.
 
 ```pseudocode
 print("Codigo ASCII de la letra de una cadena es par o no")
@@ -42,3 +43,19 @@ else:
     print("el codigo ASCII es impar.")
 ```
 [![punto2.png](https://i.postimg.cc/brbm5YL6/punto2.png)](https://postimg.cc/p5WQhHw8)
+3.  Dado un carácter, construya un programa en Python para determinar si el carácter es un dígito o no.
+* para este en la entrada solicite con la funcion input( ), que se ingresara el caracter 
+* Luego, verifica si el caracter es digito o no con la funcion isdigit( ), si este es un digito imprime el mensaje indicando que es un digito, de lo contrario, muestra que no lo es. 
+
+```pseudocode
+print("programa para determinar si un caracter es digito o no")
+#Entradas
+caracter = input("ingrese un caracter:  ")
+#Proceso 
+if caracter.isdigit():
+    print(f"'{caracter}' es un digito.")
+else:
+    print(f"'{caracter}' NO es un digito.")
+```
+[![punto3.png](https://i.postimg.cc/rsQN3dxN/punto3.png)](https://postimg.cc/N22XrjNK)
+
