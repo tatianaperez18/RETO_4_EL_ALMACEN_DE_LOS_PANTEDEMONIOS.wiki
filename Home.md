@@ -1,0 +1,44 @@
+# RETO_Nº_4_EL_ALMACEN_DE_LOS_PANDEMONIOS
+
+#####Resolver los siguientes problemas usando notebook de python 
+1. Dado un número entero, determinar si ese número corresponde al código ASCII de una vocal minúscula.
+
+* en este punto, cree las entradas para insertar el numero con la funcion int que declara que sea entero y input para que el usuario ejecute el dato y la lista del numero correspondiente de las vocales minusculas del codigo ASCII.
+* luego, en el proceso si este numero pertenece a la lista del numero de las vocales miusculas, entonces, enviara el mensaje correspondiente, si no es asi, tambien imprimira el mensaje correspondiente.
+
+```pseudocode
+print("Determinar si el número n corresponde al código ASCII de una vocal minúscula")
+#Entradas
+n_entero = int(input("ingresa el numero entero: "))
+vocales_min = [97, 101, 105, 111, 117]
+#Proceso  
+if n_entero in vocales_min:
+    print("el numero corresponde a una vocal minuscula.")
+else: 
+    print("el numero corresponde NO a una vocal minuscula.")
+```
+[![punto1.png](https://i.postimg.cc/C1j9X4vT/punto1.png)](https://postimg.cc/62pHGCJY)
+
+2.  Dada una cadena de longitud 1, determine si el código ASCII de primera letra de la cadena es par o no.
+* Para este declare la entrada cadena para ingresar el caracter de longitud 1
+* luego en proceso declare un condicional if verificando si la cadena contiene longitud 1 utilizando (len)  entonces si la cadena contiene 1 caracter el codigo dentro del bloque if se ejecutara de lo contrario se imprimira que este debe contener una longitud de 1 
+* Luego, ejecute una entrada para obtener el valor ASCII utilizando la funcion ord para hallar el valor ASCII de la cadena  y que se imprima el valor de ASCII.
+* consiguiente a esto declare otro condicional, para hallar si es par o impar dividiendolo en dos y verificando que su residuo sea de cero.
+
+```pseudocode
+print("Codigo ASCII de la letra de una cadena es par o no")
+#Entradas
+cadena = input("ingresa una cadena de longitud 1: "))
+#Proceso  
+if len(cadena) != 1:
+    print("La cadena tiene longitud 1.")
+else: 
+    print("La cadena tiene longitud 1.")
+codigo_ascii = ord( cadena )
+print(codigo_ascii)
+if codigo_ascii % 2 == 0:
+    print("el codigo ASCII de es par")
+else:
+    print("el codigo ASCII es impar.")
+```
+[![punto2.png](https://i.postimg.cc/brbm5YL6/punto2.png)](https://postimg.cc/p5WQhHw8)
