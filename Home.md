@@ -1,6 +1,6 @@
 # RETO_Nº_4_EL_ALMACEN_DE_LOS_PANDEMONIOS
 
-##### Resolver los siguientes problemas usando notebook de python 
+##### Resolver los siguientes problemas usando notebook de Python 
 1. Dado un número entero, determinar si ese número corresponde al código ASCII de una vocal minúscula.
 
 * en este punto, cree las entradas para insertar el numero con la función int( ), que declara que sea entero y input( ), para que el usuario ejecute el dato, y cree la lista del numero correspondiente de las vocales minúsculas del código ASCII.
@@ -27,7 +27,7 @@ else:
 * consiguiente a esto, declare otro condicional, para hallar si es par o impar dividiéndolo en dos y verificando que su residuo sea de cero.
 
 ```pseudocode
-print("Codigo ASCII de la letra de una cadena es par o no")
+print("Código ASCII de la letra de una cadena es par o no")
 #Entradas
 cadena = input("ingresa una cadena de longitud 1: "))
 #Proceso  
@@ -44,18 +44,18 @@ else:
 ```
 [![punto2.png](https://i.postimg.cc/brbm5YL6/punto2.png)](https://postimg.cc/p5WQhHw8)
 3.  Dado un carácter, construya un programa en Python para determinar si el carácter es un dígito o no.
-* para este en la entrada solicite con la funcion input( ), que se ingresara el caracter 
-* Luego, verifica si el caracter es digito o no con la funcion isdigit( ), si este es un digito imprime el mensaje indicando que es un digito, de lo contrario, muestra que no lo es. 
+* para este en la entrada solicite con la función input( ), que se ingresara el carácter. 
+* Luego, verifica si el carácter es digito o no con la función isdigit( ), si este es un digito imprime el mensaje indicando que es un digito, de lo contrario, muestra que no lo es. 
 
 ```pseudocode
-print("programa para determinar si un caracter es digito o no")
+print("programa para determinar si un carácter es digito o no")
 #Entradas
-caracter = input("ingrese un caracter:  ")
+carácter = input("ingrese un carácter:  ")
 #Proceso 
 if caracter.isdigit():
-    print(f"'{caracter}' es un digito.")
+    print(f"'{carácter}' es un digito.")
 else:
-    print(f"'{caracter}' NO es un digito.")
+    print(f"'{carácter}' NO es un digito.")
 ```
 [![punto3.png](https://i.postimg.cc/rsQN3dxN/punto3.png)](https://postimg.cc/N22XrjNK)
 
@@ -63,8 +63,8 @@ else:
  + Positivo: "El número x es positivo"
  + Negativo: "El número x es negativo"
  + Cero (0): "El número x es el neutro para la suma"
-*  para esta entrada utilice la funcion float( ), para determinar que sean numeros reales y utilizando la funcion input( ) para que el usuario ejecute el numero.
-* con siguiente a esto, verifique con un condicional con la estructura if, elif para comprobar la siguiente condicion si la primera es falsa , else y imprimiendo el mensaje para cada uno.
+*  para esta entrada utilice la función float( ), para determinar que sean números reales y utilizando la función input( ) para que el usuario ejecute el numero.
+* con siguiente a esto, verifique con un condicional con la estructura if, elif para comprobar la siguiente condición si la primera es falsa , else y imprimiendo el mensaje para cada uno.
 
 ```pseudocode
 print("programa para determinar si un numero real es negativo, positivo o cero)
@@ -82,9 +82,9 @@ else
 
 5. Dado el centro y el radio de un círculo, determinar si un punto de R2 pertenece o no al interior del círculo.
 
-* para este en primer lugar , empece para que el usuario ponga las coordenadas del centro y del punto frente a los ejes x, y, desde luego indique el radio lo ejecute con la funcion float( ), para presentar los numeros en decimal y el radio del circulo,
-* luego, calcule la distancia con la funcion math.sqrt( ) para hallar la raiz cuadrada del punto menos el centro de la coordenada en x elevado al cuadrado esto sumado  con el punto menos el centro de la coordenada en y elevado al cuadrado. 
-* luego agregue un condicional con la estructura if, elif para comprobar la siguiente condicion si la primera es falsa , else, para verificar si la distancia calculada, esta entre el radio o en la circunferencia del circulo o ,de lo contrario, fuera del circulo imprimiendo el mensaje para cada uno. 
+* para este en primer lugar , empecé para que el usuario ponga las coordenadas del centro y del punto frente a los ejes x, y, desde luego indique el radio lo ejecute con la función float( ), para presentar los números en decimal y el radio del circulo.
+* luego, calcule la distancia con la funcion math.sqrt( ) para hallar la raíz cuadrada del punto menos el centro de la coordenada en x elevado al cuadrado esto sumado  con el punto menos el centro de la coordenada en y elevado al cuadrado. 
+* luego agregue un condicional con la estructura if, elif para comprobar la siguiente condición si la primera es falsa , else, para verificar si la distancia calculada, esta entre el radio o en la circunferencia del circulo o ,de lo contrario, fuera del circulo imprimiendo el mensaje para cada uno. 
 
 ```pseudocode
 print("programa para determinar si punto R2 pertenece en el interior del circulo")
@@ -104,3 +104,21 @@ else:
     print("el punto esta afuera del circulo")
 ```
 [![punto5.png](https://i.postimg.cc/9QYWZqRJ/punto5.png)](https://postimg.cc/JstVW0Qk)
+6. Dadas tres longitudes positivas, determinar si con esas longitudes se
+puede construir un triángulo.
+* para este, declare las entradas de las tres longitudes que especifique el usuario con la función float( ), para indicar que sean positios y además decimales.
+* luego, con un condicional verifique si es posible construir un triangulo dadas las longitudes sumando dos lados y que la suma de estos sea mayo que el tercer lado y así hasta que se aplique con todos los lados y sumas posibles. Luego, imprimí el mensaje si cumple con la condición o no.
+ 
+```pseudocode
+print("programa para verificar si es posible construir un triangulo con tres longitudes dadas")
+#Entradas
+L1 = float(input("Ingrese la longitud del primer lado: "))
+L2 = float(input("Ingrese la longitud del segundo lado: "))
+L3 = float(input("Ingrese la longitud del tercer lado: "))
+#Proceso
+if L1 + L2 > L3 and L2 + L3 > L1 and L1 + L3 > L2:
+    print("es posible formar un triagulo con estas longitudes")
+else:
+    print("NO es posible formar un triagulo con estas longitudes")
+```
+[![punto6.png](https://i.postimg.cc/pd7XLMnH/punto6.png)](https://postimg.cc/FfyQTqZW)
