@@ -79,3 +79,28 @@ else
     print("el numero es cero.")
 ```
 [![punto4.png](https://i.postimg.cc/BQym0VjW/punto4.png)](https://postimg.cc/KRPP7Q7Q)
+
+5. Dado el centro y el radio de un círculo, determinar si un punto de R2 pertenece o no al interior del círculo.
+
+* para este en primer lugar , empece para que el usuario ponga las coordenadas del centro y del punto frente a los ejes x, y, desde luego indique el radio lo ejecute con la funcion float( ), para presentar los numeros en decimal y el radio del circulo,
+* luego, calcule la distancia con la funcion math.sqrt( ) para hallar la raiz cuadrada del punto menos el centro de la coordenada en x elevado al cuadrado esto sumado  con el punto menos el centro de la coordenada en y elevado al cuadrado. 
+* luego agregue un condicional con la estructura if, elif para comprobar la siguiente condicion si la primera es falsa , else, para verificar si la distancia calculada, esta entre el radio o en la circunferencia del circulo o ,de lo contrario, fuera del circulo imprimiendo el mensaje para cada uno. 
+
+```pseudocode
+print("programa para determinar si punto R2 pertenece en el interior del circulo")
+#Entradas
+radio = float(input("ingresa el radio del circulo: "))
+centro_x = float(input("ingresa la coordenada x del centro del circulo: "))
+centro_y = float(input("ingresa la coordenada y del centro del circulo: "))
+punto_x = float(input("ingresa la coordenada x del punto: "))
+punto_y = float(input("ingresa la coordenada y del punto: "))
+#Proceso
+distancia = math,sqrt((punto_x - centro_x)**2 + (punto_y - centro_y)**2) 
+if distancia < radio:
+    print("el punto esta dentro del circulo")
+elif distancia == radio:
+    print("el punto esta en la circunferencia del circulo")
+else: 
+    print("el punto esta afuera del circulo")
+```
+[![punto5.png](https://i.postimg.cc/9QYWZqRJ/punto5.png)](https://postimg.cc/JstVW0Qk)
