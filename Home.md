@@ -59,3 +59,23 @@ else:
 ```
 [![punto3.png](https://i.postimg.cc/rsQN3dxN/punto3.png)](https://postimg.cc/N22XrjNK)
 
+4. Dado un número real x, construya un programa que permita determinar si el número es positivo, negativo o cero. Para cada caso de debe imprimir el texto que se especifica a continuación:
+ + Positivo: "El número x es positivo"
+ + Negativo: "El número x es negativo"
+ + Cero (0): "El número x es el neutro para la suma"
+*  para esta entrada utilice la funcion float( ), para determinar que sean numeros reales y utilizando la funcion input( ) para que el usuario ejecute el numero.
+* con siguiente a esto, verifique con un condicional con la estructura if, elif para comprobar la siguiente condicion si la primera es falsa , else y imprimiendo el mensaje para cada uno.
+
+```pseudocode
+print("programa para determinar si un numero real es negativo, positivo o cero)
+#Entradas
+n = float(input("ingresa un numero real:  ))
+#Proceso 
+if n > 0:
+    print("el numero es positivo.")
+elif x < 0:
+    print("el numero es negativo.")
+else
+    print("el numero es cero.")
+```
+[![punto4.png](https://i.postimg.cc/BQym0VjW/punto4.png)](https://postimg.cc/KRPP7Q7Q)
