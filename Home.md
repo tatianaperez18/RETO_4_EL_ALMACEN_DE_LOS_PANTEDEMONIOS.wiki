@@ -63,13 +63,13 @@ else:
  + Positivo: "El número x es positivo"
  + Negativo: "El número x es negativo"
  + Cero (0): "El número x es el neutro para la suma"
-*  para esta entrada utilice la función float( ), para determinar que sean números reales y utilizando la función input( ) para que el usuario ejecute el numero.
+*  para esta entrada utilice la función float( ), para determinar que sean números decimales y reales tanto positivos como negativos y utilizando la función input( ) para que el usuario ejecute el numero.
 * con siguiente a esto, verifique con un condicional con la estructura if, elif para comprobar la siguiente condición si la primera es falsa , else y imprimiendo el mensaje para cada uno.
 
 ```pseudocode
 print("programa para determinar si un numero real es negativo, positivo o cero)
 #Entradas
-n = float(input("ingresa un numero real:  ))
+n = int(input("ingresa un numero real:  ))
 #Proceso 
 if n > 0:
     print("el numero es positivo.")
@@ -82,18 +82,18 @@ else
 
 5. Dado el centro y el radio de un círculo, determinar si un punto de R2 pertenece o no al interior del círculo.
 
-* para este en primer lugar , empecé para que el usuario ponga las coordenadas del centro y del punto frente a los ejes x, y, desde luego indique el radio lo ejecute con la función float( ), para presentar los números en decimal y el radio del circulo.
+* para este en primer lugar , empecé para que el usuario ponga las coordenadas del centro y del punto frente a los ejes x, y, desde luego indique el radio lo ejecute con la función int( ), para presentar los números enteros tanto positivos como negativos y el radio del circulo.
 * luego, calcule la distancia con la funcion math.sqrt( ) para hallar la raíz cuadrada del punto menos el centro de la coordenada en x elevado al cuadrado esto sumado  con el punto menos el centro de la coordenada en y elevado al cuadrado. 
 * luego agregue un condicional con la estructura if, elif para comprobar la siguiente condición si la primera es falsa , else, para verificar si la distancia calculada, esta entre el radio o en la circunferencia del circulo o ,de lo contrario, fuera del circulo imprimiendo el mensaje para cada uno. 
 
 ```pseudocode
 print("programa para determinar si punto R2 pertenece en el interior del circulo")
 #Entradas
-radio = float(input("ingresa el radio del circulo: "))
-centro_x = float(input("ingresa la coordenada x del centro del circulo: "))
-centro_y = float(input("ingresa la coordenada y del centro del circulo: "))
-punto_x = float(input("ingresa la coordenada x del punto: "))
-punto_y = float(input("ingresa la coordenada y del punto: "))
+radio = int(input("ingresa el radio del circulo: "))
+centro_x = int(input("ingresa la coordenada x del centro del circulo: "))
+centro_y = int(input("ingresa la coordenada y del centro del circulo: "))
+punto_x = int(input("ingresa la coordenada x del punto: "))
+punto_y = int(input("ingresa la coordenada y del punto: "))
 #Proceso
 distancia = math,sqrt((punto_x - centro_x)**2 + (punto_y - centro_y)**2) 
 if distancia < radio:
