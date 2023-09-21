@@ -69,7 +69,7 @@ else:
 ```pseudocode
 print("programa para determinar si un numero real es negativo, positivo o cero)
 #Entradas
-n = int(input("ingresa un numero real:  ))
+n = float(input("ingresa un numero real:  ))
 #Proceso 
 if n > 0:
     print("el numero es positivo.")
