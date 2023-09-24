@@ -29,7 +29,7 @@ else:
 ```pseudocode
 print("Código ASCII de la letra de una cadena es par o no")
 #Entradas
-cadena = input("ingresa una cadena de longitud 1: "))
+cadena = input("ingresa una cadena de longitud 1: ")
 #Proceso  
 if len(cadena) != 1:
     print("La cadena tiene longitud 1.")
@@ -69,13 +69,13 @@ else:
 ```pseudocode
 print("programa para determinar si un numero real es negativo, positivo o cero)
 #Entradas
-n = float(input("ingresa un numero real:  ))
+n = float(input("ingresa un numero real:  "))
 #Proceso 
 if n > 0:
     print("el numero es positivo.")
 elif x < 0:
     print("el numero es negativo.")
-else
+else:
     print("el numero es cero.")
 ```
 [![punto4.png](https://i.postimg.cc/BQym0VjW/punto4.png)](https://postimg.cc/KRPP7Q7Q)
